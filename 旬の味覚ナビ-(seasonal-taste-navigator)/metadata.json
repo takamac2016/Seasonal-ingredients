@@ -1,0 +1,5 @@
+{
+  "name": "旬の味覚ナビ (Seasonal Taste Navigator)",
+  "description": "日付とジャンルから、今が旬の食材をAIが提案してくれるアプリです。",
+  "requestFramePermissions": []
+}
